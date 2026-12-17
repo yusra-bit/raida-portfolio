@@ -1,5 +1,4 @@
 import { motion, useReducedMotion } from 'motion/react'
-import { ImageFrame } from '@/components/ui'
 import type { HeroPhoto as HeroPhotoData } from '@/data/hero'
 import { cn } from '@/lib/cn'
 import { duration, intro, introEnd, transition } from '@/lib/motion'
@@ -20,7 +19,7 @@ interface HeroPhotoProps {
  * One photograph in the collage. Three layers, each owning one job so animations never fight:
  * positioner (layout) > entrance and tilt (load + hover) > drift (idle float).
  */
-export function HeroPhoto({ photo, placement, rotate, delay, drift }: HeroPhotoProps) {
+export function HeroPhoto({ placement, rotate, delay, drift }: HeroPhotoProps) {
   const reduced = useReducedMotion()
 
   return (

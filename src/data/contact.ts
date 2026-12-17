@@ -26,13 +26,10 @@ export const contact = {
     'Whether you have a project in mind, need creative coverage or simply want to collaborate, I’d love to hear from you.',
 
   emailLabel: 'Email',
-  email: '[RAIDA EMAIL ADDRESS]',
+  email:  'raidamunir2@gmail.com' ,
   emailSubject: 'New project enquiry',
-
+  
   ctaLabel: 'Start a project',
 
-  socials: [
-    { label: 'Instagram', url: 'https://www.instagram.com/[YOUR-INSTAGRAM-USERNAME]' },
-    { label: 'TikTok', url: 'https://www.tiktok.com/@[YOUR-TIKTOK-USERNAME]' },
-  ],
+ 
 }
